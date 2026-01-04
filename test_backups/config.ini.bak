@@ -1,0 +1,41 @@
+[General]
+; Comma-separated list of Threads usernames
+target_usernames = shygirlmoney,facelessvibesdigital
+; Path to the JSON file containing session cookies
+cookie_file_path = cookies.json
+; Directory to save scraped JSON data
+output_directory = ./output_data
+; Path to the log file
+log_file = ./logs/scraper.log
+; Run browser in headless mode (true/false)
+headless_browser = true
+
+[ScrapingDelays]
+; Delays in seconds, can be float. Min should generally be <= Max.
+; Minimum delay for general actions (e.g., page load, small waits)
+action_min = 2.5
+; Maximum delay for general actions
+action_max = 5.0
+; Minimum delay between scraping individual posts
+post_min = 5.0
+; Maximum delay between scraping individual posts
+post_max = 10.0
+; Minimum delay after a scroll action
+scroll_min = 2
+; Maximum delay after a scroll action
+scroll_max = 4
+
+[Retries]
+; Maximum number of attempts for failing operations (e.g., page navigation)
+max_attempts = 3
+; Base delay in seconds before a retry
+retry_delay_seconds = 5
+
+[ScrapingLimits]
+# Maximum number of scroll attempts before giving up (safety limit)
+max_profile_scroll_iterations = 100
+# Number of consecutive stable scrolls before assuming end of feed
+max_scroll_stabilization_attempts = 3
+
+# Additional wait time after scroll (milliseconds)
+post_scroll_wait_ms = 1000

@@ -1,0 +1,14 @@
+version: '3'
+
+volumes:
+  playwright_chromium_cache:
+
+services:
+  scraper_app:
+    build:
+      context: .
+    volumes:
+      - ./:/app
+      - playwright_chromium_cache:/ms-playwright
+    stdin_open: true
+    tty: true

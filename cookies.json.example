@@ -1,0 +1,28 @@
+[
+  {
+    "name": "sessionid",
+    "value": "YOUR_THREADS_SESSION_ID_VALUE",
+    "domain": ".threads.net",
+    "path": "/",
+    "expires": 1700000000000,
+    "size": 0,
+    "httpOnly": true,
+    "secure": true,
+    "session": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "csrftoken",
+    "value": "YOUR_THREADS_CSRF_TOKEN_VALUE",
+    "domain": ".threads.net",
+    "path": "/",
+    "expires": 1700000000000,
+    "size": 0,
+    "httpOnly": false,
+    "secure": true,
+    "session": false,
+    "sameSite": "Lax"
+  }
+  // Add other relevant cookie examples if known for .threads.net or .instagram.com
+  // Emphasize to the user that they need to export their actual cookies.
+]
